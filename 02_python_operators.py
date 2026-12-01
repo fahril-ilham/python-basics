@@ -47,3 +47,10 @@ print("12 >= 10:", operator5)
 operator6 = 4 <= 3 # operator kurang dari atau sama dengan
 print("4 <= 3:", operator6)
 
+## Operator Logika: membandingkan sebuah kondisi yang menghasilkan True atau False
+isLogin = True
+isAdmin = False
+print(isLogin and isAdmin) # operator and
+print(isLogin or isAdmin) # operator or
+print(not isLogin) # operator not
+
