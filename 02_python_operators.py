@@ -69,3 +69,9 @@ print(num)
 num %= 10 # operator modulus (%)
 print(num)
 
+## Operator Membership: untuk mengetahui apakah sebuah data terdapat di dalam list atau sequence
+in_operator = "apel" in ["apel", "pisang", "mangga"]
+print(in_operator)
+not_in_operator = "20" not in "Pria itu berumur 20"
+print(not_in_operator)
+
