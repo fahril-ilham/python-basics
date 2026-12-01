@@ -83,3 +83,18 @@ b = [1, 2, 3]
 is_not_operator = a is not b
 print(is_not_operator)
 
+## Precedence Operator: mengatur urutan operator yang akan dievaluasi terlebih dulu
+### 1. Parentheses ()
+### 2. Exponentiation **
+### 3. Unary -, + 
+### 4. Multiplication *, Division /, Floor Division //, Modulus %
+### 5. Addition +, Substraction -
+### 6. Bitwise Shifts <<, >>
+### 7. Bitwise AND &
+### 8. Bitwise XOR ^
+### 9. Bitwise OR |
+### 10. Comparison Operators ==, !=, >, <, >=, <=, is, is not, in, not in
+### 11. Boolean NOT not
+### 12. Boolean AND and
+### 13. Boolean OR or
+
