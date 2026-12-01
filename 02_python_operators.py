@@ -75,3 +75,11 @@ print(in_operator)
 not_in_operator = "20" not in "Pria itu berumur 20"
 print(not_in_operator)
 
+## Operator Identity: mengecek apakah dua variabel sama persis identitas/alamat memori
+is_operator = type("5") is int
+print(is_operator)
+a = [1, 2, 3]
+b = [1, 2, 3]
+is_not_operator = a is not b
+print(is_not_operator)
+
