@@ -54,3 +54,18 @@ print(isLogin and isAdmin) # operator and
 print(isLogin or isAdmin) # operator or
 print(not isLogin) # operator not
 
+## Operator Gabungan: menggabungkan salah satu operator aritmatika dengan assignment operator (=)
+num = 20
+num += 10 # operator penambahan (+)
+print(num)
+num -= 10 # operator pengurangan (-)
+print(num)
+num *= 10 # operator perkalian (*)
+print(num)
+num /= 10 # operator pembagian (/)
+print(num)
+num **= 10 # operator pangkat (**)
+print(num)
+num %= 10 # operator modulus (%)
+print(num)
+
